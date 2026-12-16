@@ -89,6 +89,7 @@ export const buildPlanAppliedRateCard = (
   __typename: 'PlanAppliedRateCard',
   id: APPLIED_RATE_CARD_ID,
   units: 12,
+  billingScope: ContractAppliedRateCardBillingScopeEnum.Cycle,
   ratePhasesCount: 2,
   catalogPlan: {
     __typename: 'CatalogPlan',
